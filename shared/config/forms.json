@@ -1,0 +1,2854 @@
+[
+  {
+    "code": "FR-TR-01",
+    "title": "PERMOHONAN DAN SKRINING",
+    "description": "Penerimaan permohonan layanan dan penetapan respons awal oleh Posko.",
+    "groups": [
+      {
+        "title": "A. Data permohonan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nama petugas Posko"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Nama pemohon dan hubungan dengan pasien"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Nomor telepon pemohon"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Nama / identitas pasien (minimum diperlukan)"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Usia pasien (tahun)"
+          },
+          {
+            "kind": "input",
+            "id": "17",
+            "label": "Lokasi jemput / Fasyankes pengirim"
+          },
+          {
+            "kind": "input",
+            "id": "18",
+            "label": "Tujuan / Fasyankes penerima"
+          },
+          {
+            "kind": "input",
+            "id": "19",
+            "label": "Jadwal diminta"
+          },
+          {
+            "kind": "input",
+            "id": "20",
+            "label": "Jenis rute"
+          }
+        ]
+      },
+      {
+        "title": "B. Skrining awal",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "23",
+            "label": "Kondisi / keluhan / kebutuhan mobilisasi"
+          },
+          {
+            "kind": "input",
+            "id": "24",
+            "label": "Kebutuhan oksigen atau alat menurut pelapor"
+          },
+          {
+            "kind": "input",
+            "id": "25",
+            "label": "Dugaan infeksi / isolasi"
+          },
+          {
+            "kind": "input",
+            "id": "26",
+            "label": "Risiko memburuk / tanda bahaya menurut pelapor"
+          },
+          {
+            "kind": "input",
+            "id": "27",
+            "label": "Kebutuhan pendamping"
+          },
+          {
+            "kind": "input",
+            "id": "28",
+            "label": "Kondisi rute / akses lokasi"
+          },
+          {
+            "kind": "input",
+            "id": "29",
+            "label": "Arahan tenaga kesehatan / Posko"
+          }
+        ]
+      },
+      {
+        "title": "C. Keputusan dan eskalasi",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "32",
+            "label": "Klasifikasi awal (belum final)"
+          },
+          {
+            "kind": "input",
+            "id": "33",
+            "label": "Status permohonan"
+          },
+          {
+            "kind": "input",
+            "id": "34",
+            "label": "Eskalasi darurat / konsultasi medis"
+          },
+          {
+            "kind": "input",
+            "id": "35",
+            "label": "Alasan keputusan / pihak yang dihubungi"
+          },
+          {
+            "kind": "input",
+            "id": "36",
+            "label": "Waktu tindak lanjut"
+          },
+          {
+            "kind": "input",
+            "id": "37",
+            "label": "Nama / paraf petugas Posko"
+          },
+          {
+            "kind": "note",
+            "id": "38",
+            "label": "Bukan asesmen klinis final. Jika kondisi gawat atau tidak jelas, lakukan eskalasi menurut SPO; jangan menunda pertolongan karena biaya."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-TR-02",
+    "title": "ASESMEN KELAYAKAN TRANSFER",
+    "description": "Dokumentasi pemeriksaan dan keputusan tenaga berwenang sebelum transport.",
+    "groups": [
+      {
+        "title": "A. Identitas dan rujukan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Identitas pasien / nomor rekam medis"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Fasyankes / dokter pengirim"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Fasyankes / unit penerima dan kontak"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Diagnosis / indikasi transfer (dari tenaga berwenang)"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Persetujuan penerima"
+          },
+          {
+            "kind": "input",
+            "id": "17",
+            "label": "Persetujuan pasien / penanggung jawab"
+          }
+        ]
+      },
+      {
+        "title": "B. Kondisi pasien dan kebutuhan",
+        "fields": [
+          {
+            "kind": "fixed",
+            "id": "20",
+            "columns": [
+              "Parameter",
+              "Hasil / nilai",
+              "Catatan"
+            ],
+            "items": [
+              {
+                "id": "21",
+                "label": "Kesadaran"
+              },
+              {
+                "id": "22",
+                "label": "Tekanan darah (mmHg)"
+              },
+              {
+                "id": "23",
+                "label": "Nadi (x/menit)"
+              },
+              {
+                "id": "24",
+                "label": "Respirasi (x/menit)"
+              },
+              {
+                "id": "25",
+                "label": "Saturasi O₂ (%)"
+              },
+              {
+                "id": "26",
+                "label": "Suhu (°C)"
+              },
+              {
+                "id": "27",
+                "label": "Nyeri / kondisi lain"
+              }
+            ],
+            "rows": 0
+          },
+          {
+            "kind": "input",
+            "id": "28",
+            "label": "Risiko perubahan kondisi / infeksi / isolasi"
+          },
+          {
+            "kind": "input",
+            "id": "29",
+            "label": "Terapi, perangkat, oksigen dan kebutuhan monitoring"
+          },
+          {
+            "kind": "input",
+            "id": "30",
+            "label": "Rencana penanganan bila memburuk"
+          }
+        ]
+      },
+      {
+        "title": "C. Penetapan transfer",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "33",
+            "label": "Klasifikasi layanan"
+          },
+          {
+            "kind": "input",
+            "id": "34",
+            "label": "Kelayakan transfer"
+          },
+          {
+            "kind": "input",
+            "id": "35",
+            "label": "Komposisi kru / kompetensi"
+          },
+          {
+            "kind": "input",
+            "id": "36",
+            "label": "Peralatan dan cadangan yang diperlukan"
+          },
+          {
+            "kind": "input",
+            "id": "37",
+            "label": "Nama dan kewenangan pemeriksa"
+          },
+          {
+            "kind": "input",
+            "id": "38",
+            "label": "Tanggal / jam penilaian dan tanda tangan"
+          },
+          {
+            "kind": "note",
+            "id": "39",
+            "label": "Keputusan klinis oleh tenaga berwenang; form tidak menggantikan stabilisasi, rencana klinis atau protokol rujukan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-TR-03",
+    "title": "ESTIMASI DAN PERSETUJUAN BIAYA",
+    "description": "Estimasi tertulis sebelum penugasan berbayar; tarif diisi sesuai keputusan yang sah.",
+    "groups": [
+      {
+        "title": "A. Identitas dan dasar tarif",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nama pengguna / penanggung jawab"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Klasifikasi"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Rute dan zona dasar"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Nomor / versi SK tarif (wajib setelah disahkan)"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Perkiraan jarak tambahan (km)"
+          },
+          {
+            "kind": "input",
+            "id": "17",
+            "label": "Persetujuan estimasi rute pergi / kembali"
+          }
+        ]
+      },
+      {
+        "title": "B. Estimasi komponen (Rp)",
+        "fields": [
+          {
+            "kind": "cost",
+            "id": "20",
+            "columns": [
+              "Komponen",
+              "Jumlah / unit",
+              "Tarif per unit (Rp)",
+              "Subtotal (Rp)"
+            ],
+            "items": [
+              {
+                "id": "21",
+                "label": "Tarif dasar armada"
+              },
+              {
+                "id": "22",
+                "label": "Jarak tambahan (km × tarif/km)"
+              },
+              {
+                "id": "23",
+                "label": "Perawat tambahan 6 jam"
+              },
+              {
+                "id": "24",
+                "label": "Kelebihan jam perawat"
+              },
+              {
+                "id": "25",
+                "label": "Dokter umum 6 jam"
+              },
+              {
+                "id": "26",
+                "label": "Kelebihan jam dokter umum"
+              },
+              {
+                "id": "27",
+                "label": "Dokter spesialis 6 jam"
+              },
+              {
+                "id": "28",
+                "label": "Kelebihan jam dokter spesialis"
+              },
+              {
+                "id": "29",
+                "label": "Biaya tunggu kendaraan"
+              },
+              {
+                "id": "30",
+                "label": "Kebutuhan perangkat / bahan khusus"
+              },
+              {
+                "id": "31",
+                "label": "Tol / parkir / penyeberangan"
+              },
+              {
+                "id": "32",
+                "label": "Konsumsi / akomodasi / lainnya"
+              }
+            ],
+            "rows": 0
+          },
+          {
+            "kind": "total",
+            "id": "33",
+            "label": "SUBTOTAL BIAYA"
+          },
+          {
+            "kind": "input",
+            "id": "34",
+            "label": "Subsidi disetujui (Rp)"
+          },
+          {
+            "kind": "total",
+            "id": "35",
+            "label": "JUMLAH KEWAJIBAN PENGGUNA"
+          },
+          {
+            "kind": "note",
+            "id": "36",
+            "label": "Isi jumlah dan tarif per unit untuk seluruh komponen; gunakan 0 pada yang tidak berlaku. Sel abu-abu/merah muda dihitung otomatis. Tarif dan subsidi harus diverifikasi."
+          }
+        ]
+      },
+      {
+        "title": "C. Persetujuan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "39",
+            "label": "Status estimasi"
+          },
+          {
+            "kind": "input",
+            "id": "40",
+            "label": "Catatan layanan, biaya aktual dan komponen belum diketahui"
+          },
+          {
+            "kind": "input",
+            "id": "41",
+            "label": "Nama / tanda tangan pengguna"
+          },
+          {
+            "kind": "input",
+            "id": "42",
+            "label": "Nama / tanda tangan petugas"
+          },
+          {
+            "kind": "input",
+            "id": "43",
+            "label": "Tanggal / jam persetujuan"
+          },
+          {
+            "kind": "note",
+            "id": "44",
+            "label": "Isi angka 0 untuk komponen yang tidak berlaku. Tarif/usulan dalam SPO belum merupakan tarif berlaku. Kebutuhan klinis tidak boleh dikurangi karena biaya."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-TR-04",
+    "title": "PENUGASAN DAN KESIAPAN",
+    "description": "Daftar tilik armada, SDM dan sumber daya sebelum keberangkatan.",
+    "groups": [
+      {
+        "title": "A. Penugasan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nomor armada / nomor polisi"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Kelas layanan"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Rute / tujuan dan kontak penerima"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Koordinator / Posko"
+          },
+          {
+            "kind": "repeat",
+            "id": "16",
+            "columns": [
+              "Nama personel",
+              "Peran",
+              "Kompetensi / izin",
+              "Paraf"
+            ],
+            "items": [],
+            "rows": 5
+          }
+        ]
+      },
+      {
+        "title": "B. Daftar tilik sebelum berangkat",
+        "fields": [
+          {
+            "kind": "check",
+            "id": "23",
+            "columns": [
+              "No.",
+              "Pemeriksaan",
+              "Hasil",
+              "Catatan / tindakan"
+            ],
+            "items": [
+              {
+                "id": "24",
+                "label": "SIM / dokumen armada / kelayakan"
+              },
+              {
+                "id": "25",
+                "label": "Ban, rem, bahan bakar, lampu dan sirene"
+              },
+              {
+                "id": "26",
+                "label": "Komunikasi / APAR / sabuk"
+              },
+              {
+                "id": "27",
+                "label": "Tandu, pengunci, alat mobilisasi"
+              },
+              {
+                "id": "28",
+                "label": "Oksigen dan cadangan sesuai rencana"
+              },
+              {
+                "id": "29",
+                "label": "BVM, alat bantu napas, suction / AED sesuai standar"
+              },
+              {
+                "id": "30",
+                "label": "Monitor dasar / tanda vital"
+              },
+              {
+                "id": "31",
+                "label": "Alat Kritikal sesuai rencana klinis"
+              },
+              {
+                "id": "32",
+                "label": "Cadangan daya / oksigen / rute cadangan"
+              },
+              {
+                "id": "33",
+                "label": "APD, kebersihan, wadah limbah"
+              },
+              {
+                "id": "34",
+                "label": "Dokumen, asesmen dan konfirmasi penerima"
+              },
+              {
+                "id": "35",
+                "label": "Briefing keselamatan dan serah terima"
+              }
+            ],
+            "rows": 0
+          }
+        ]
+      },
+      {
+        "title": "C. Keputusan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "38",
+            "label": "Status kesiapan"
+          },
+          {
+            "kind": "input",
+            "id": "39",
+            "label": "Koreksi / penggantian / arahan"
+          },
+          {
+            "kind": "input",
+            "id": "40",
+            "label": "Nama / paraf pemeriksa"
+          },
+          {
+            "kind": "input",
+            "id": "41",
+            "label": "Nama / paraf koordinator"
+          },
+          {
+            "kind": "input",
+            "id": "42",
+            "label": "Jam keberangkatan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-TR-05",
+    "title": "PEMANTAUAN TRANSPORTASI",
+    "description": "Pencatatan kondisi dan tindakan selama perjalanan sesuai kompetensi.",
+    "groups": [
+      {
+        "title": "A. Identitas penugasan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nomor armada / nomor polisi"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Identitas pasien / RM"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Rute / kelas"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Ketua tim / tenaga pendamping"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Jam berangkat / estimasi tiba"
+          }
+        ]
+      },
+      {
+        "title": "B. Pemantauan berkala",
+        "fields": [
+          {
+            "kind": "repeat",
+            "id": "19",
+            "columns": [
+              "Waktu",
+              "Kesadaran",
+              "TD mmHg",
+              "Nadi /menit",
+              "RR /menit",
+              "SpO₂ %",
+              "Suhu °C",
+              "Tindakan / respons"
+            ],
+            "items": [],
+            "rows": 11
+          }
+        ]
+      },
+      {
+        "title": "C. Perubahan kondisi / komunikasi",
+        "fields": [
+          {
+            "kind": "repeat",
+            "id": "32",
+            "columns": [
+              "Waktu",
+              "Kondisi / kejadian",
+              "Tindakan / terapi",
+              "Kontak / arahan"
+            ],
+            "items": [],
+            "rows": 5
+          },
+          {
+            "kind": "input",
+            "id": "38",
+            "label": "Kondisi saat tiba / kebutuhan lanjutan"
+          },
+          {
+            "kind": "input",
+            "id": "39",
+            "label": "Jam tiba"
+          },
+          {
+            "kind": "input",
+            "id": "40",
+            "label": "Nama dan paraf tenaga pencatat"
+          },
+          {
+            "kind": "note",
+            "id": "41",
+            "label": "Pemantauan dan interval mengikuti rencana klinis; eskalasi segera jika kondisi memburuk. Catat insiden pada FR-TR-09."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-TR-06",
+    "title": "SERAH TERIMA PASIEN",
+    "description": "Verifikasi penerima dan kesinambungan informasi klinis.",
+    "groups": [
+      {
+        "title": "A. Rujukan dan identitas",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Identitas pasien / RM"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Pengirim / unit asal"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Penerima / unit tujuan"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Jam tiba dan serah terima"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Identitas dan jabatan penerima terverifikasi"
+          }
+        ]
+      },
+      {
+        "title": "B. Isi serah terima",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "19",
+            "label": "Ringkasan kondisi awal / akhir dan tanda vital"
+          },
+          {
+            "kind": "input",
+            "id": "20",
+            "label": "Terapi / obat / alat yang digunakan"
+          },
+          {
+            "kind": "input",
+            "id": "21",
+            "label": "Perubahan kondisi, risiko, isolasi dan tindakan"
+          },
+          {
+            "kind": "input",
+            "id": "22",
+            "label": "Dokumen rujukan / hasil pemeriksaan"
+          },
+          {
+            "kind": "input",
+            "id": "23",
+            "label": "Barang pasien / pendamping"
+          },
+          {
+            "kind": "input",
+            "id": "24",
+            "label": "Ketidaksesuaian"
+          },
+          {
+            "kind": "input",
+            "id": "25",
+            "label": "Tindak lanjut / informasi kepada penerima"
+          }
+        ]
+      },
+      {
+        "title": "C. Bukti penerimaan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "28",
+            "label": "Status"
+          },
+          {
+            "kind": "input",
+            "id": "29",
+            "label": "Nama dan tanda tangan petugas pengantar"
+          },
+          {
+            "kind": "input",
+            "id": "30",
+            "label": "Nama, jabatan dan tanda tangan penerima"
+          },
+          {
+            "kind": "input",
+            "id": "31",
+            "label": "Tanggal / waktu"
+          },
+          {
+            "kind": "note",
+            "id": "32",
+            "label": "Jaga kerahasiaan, jangan meninggalkan pasien bila penerima belum terverifikasi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-TR-07",
+    "title": "REALISASI OPERASI DAN BIAYA",
+    "description": "Rekonsiliasi perjalanan, waktu tugas, biaya aktual, dan selisih estimasi.",
+    "groups": [
+      {
+        "title": "A. Perjalanan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nomor armada / nomor polisi"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Kelas / rute / zona"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Odometer awal (km)"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Odometer akhir (km)"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Segmen jarak di luar zona pergi (km)"
+          },
+          {
+            "kind": "input",
+            "id": "17",
+            "label": "Segmen jarak di luar zona kembali (km)"
+          },
+          {
+            "kind": "input",
+            "id": "18",
+            "label": "Jam berangkat / tiba / selesai"
+          },
+          {
+            "kind": "repeat",
+            "id": "19",
+            "columns": [
+              "Personel",
+              "Peran",
+              "Jam mulai",
+              "Jam selesai"
+            ],
+            "items": [],
+            "rows": 6
+          }
+        ]
+      },
+      {
+        "title": "B. Biaya aktual",
+        "fields": [
+          {
+            "kind": "cost",
+            "id": "27",
+            "columns": [
+              "Komponen",
+              "Jumlah / unit",
+              "Tarif per unit (Rp)",
+              "Subtotal (Rp)"
+            ],
+            "items": [
+              {
+                "id": "28",
+                "label": "Tarif dasar armada"
+              },
+              {
+                "id": "29",
+                "label": "Jarak tambahan (km × tarif/km)"
+              },
+              {
+                "id": "30",
+                "label": "Jasa personel (belum tercakup)"
+              },
+              {
+                "id": "31",
+                "label": "Waktu tunggu kendaraan"
+              },
+              {
+                "id": "32",
+                "label": "Peralatan / kebutuhan khusus"
+              },
+              {
+                "id": "33",
+                "label": "Tol / parkir / penyeberangan"
+              },
+              {
+                "id": "34",
+                "label": "Konsumsi / akomodasi"
+              },
+              {
+                "id": "35",
+                "label": "Komponen aktual lain"
+              }
+            ],
+            "rows": 0
+          },
+          {
+            "kind": "total",
+            "id": "36",
+            "label": "SUBTOTAL BIAYA"
+          },
+          {
+            "kind": "input",
+            "id": "37",
+            "label": "Subsidi disetujui (Rp)"
+          },
+          {
+            "kind": "total",
+            "id": "38",
+            "label": "JUMLAH KEWAJIBAN PENGGUNA"
+          },
+          {
+            "kind": "input",
+            "id": "39",
+            "label": "Estimasi sebelumnya (Rp)"
+          },
+          {
+            "kind": "total",
+            "id": "40",
+            "label": "SELISIH TERHADAP ESTIMASI"
+          },
+          {
+            "kind": "note",
+            "id": "41",
+            "label": "Isi jumlah dan tarif per unit untuk seluruh komponen; gunakan 0 pada yang tidak berlaku. Sel abu-abu/merah muda dihitung otomatis. Tarif dan subsidi harus diverifikasi."
+          },
+          {
+            "kind": "input",
+            "id": "42",
+            "label": "Alasan selisih / bukti biaya / persetujuan"
+          }
+        ]
+      },
+      {
+        "title": "C. Verifikasi",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "45",
+            "label": "Status rekonsiliasi"
+          },
+          {
+            "kind": "input",
+            "id": "46",
+            "label": "Nama / paraf kru"
+          },
+          {
+            "kind": "input",
+            "id": "47",
+            "label": "Nama / paraf Keuangan"
+          },
+          {
+            "kind": "input",
+            "id": "48",
+            "label": "Tanggal verifikasi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-TR-08",
+    "title": "DEKONTAMINASI DAN KESIAPAN",
+    "description": "Pencatatan PPI dan pemulihan status armada setelah layanan.",
+    "groups": [
+      {
+        "title": "A. Identitas",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nomor armada / nomor polisi"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Petugas pelaksana / pemeriksa"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Kondisi kontaminasi / isolasi"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "APD sesuai asesmen"
+          }
+        ]
+      },
+      {
+        "title": "B. Daftar tilik",
+        "fields": [
+          {
+            "kind": "check",
+            "id": "18",
+            "columns": [
+              "No.",
+              "Pemeriksaan",
+              "Hasil",
+              "Catatan / tindakan"
+            ],
+            "items": [
+              {
+                "id": "19",
+                "label": "Pisahkan bahan bersih, kotor, limbah"
+              },
+              {
+                "id": "20",
+                "label": "Pembersihan tandu dan pengunci"
+              },
+              {
+                "id": "21",
+                "label": "Pembersihan lantai, pegangan, permukaan kontak"
+              },
+              {
+                "id": "22",
+                "label": "Disinfeksi kompatibel sesuai label"
+              },
+              {
+                "id": "23",
+                "label": "Alat elektronik sesuai instruksi pabrikan"
+              },
+              {
+                "id": "24",
+                "label": "APD dan peralatan pakai ulang diproses"
+              },
+              {
+                "id": "25",
+                "label": "Limbah dan benda tajam dikelola sesuai jalur"
+              },
+              {
+                "id": "26",
+                "label": "Kebersihan tangan / personel"
+              },
+              {
+                "id": "27",
+                "label": "Stok BHP/APD/oksigen diisi kembali"
+              },
+              {
+                "id": "28",
+                "label": "Peralatan diperiksa / kerusakan dicatat"
+              }
+            ],
+            "rows": 0
+          }
+        ]
+      },
+      {
+        "title": "C. Produk dan verifikasi",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "31",
+            "label": "Nama produk / konsentrasi sesuai label"
+          },
+          {
+            "kind": "input",
+            "id": "32",
+            "label": "Waktu kontak / waktu selesai"
+          },
+          {
+            "kind": "input",
+            "id": "33",
+            "label": "Kerusakan, pajanan atau tindak lanjut"
+          },
+          {
+            "kind": "input",
+            "id": "34",
+            "label": "Status armada"
+          },
+          {
+            "kind": "input",
+            "id": "35",
+            "label": "Paraf pelaksana"
+          },
+          {
+            "kind": "input",
+            "id": "36",
+            "label": "Paraf pemeriksa / pengesahan koordinator"
+          },
+          {
+            "kind": "note",
+            "id": "37",
+            "label": "Ikuti label produk, protokol PPI dan instruksi penanggung jawab; jangan mencampur bahan kimia."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-TR-09",
+    "title": "LAPORAN INSIDEN",
+    "description": "Pencatatan fakta, tindakan segera, pemberitahuan dan koreksi.",
+    "groups": [
+      {
+        "title": "A. Identitas kejadian",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nomor armada / nomor polisi"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Nama petugas / ID personel"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Tanggal / jam dan lokasi kejadian"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Jenis kejadian"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Dampak awal / pihak terdampak (minimum data)"
+          },
+          {
+            "kind": "input",
+            "id": "17",
+            "label": "Kronologi faktual tanpa spekulasi"
+          }
+        ]
+      },
+      {
+        "title": "B. Respons dan pemberitahuan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "20",
+            "label": "Tindakan segera / pertolongan / eskalasi"
+          },
+          {
+            "kind": "input",
+            "id": "21",
+            "label": "Pihak yang diberitahu dan waktu"
+          },
+          {
+            "kind": "input",
+            "id": "22",
+            "label": "Rujukan / pemeriksaan lanjutan"
+          },
+          {
+            "kind": "input",
+            "id": "23",
+            "label": "Status bahaya / armada"
+          },
+          {
+            "kind": "input",
+            "id": "24",
+            "label": "Bukti / saksi (akses terbatas)"
+          }
+        ]
+      },
+      {
+        "title": "C. Tinjauan dan koreksi",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "27",
+            "label": "Temuan penyebab / kaji ulang oleh pihak berwenang"
+          },
+          {
+            "kind": "input",
+            "id": "28",
+            "label": "Tindakan korektif / pencegahan"
+          },
+          {
+            "kind": "input",
+            "id": "29",
+            "label": "PIC dan target penyelesaian"
+          },
+          {
+            "kind": "input",
+            "id": "30",
+            "label": "Status tindak lanjut"
+          },
+          {
+            "kind": "input",
+            "id": "31",
+            "label": "Nama / paraf pelapor"
+          },
+          {
+            "kind": "input",
+            "id": "32",
+            "label": "Nama / paraf pemeriksa"
+          },
+          {
+            "kind": "note",
+            "id": "33",
+            "label": "Utamakan keselamatan; laporan internal tidak untuk publikasi. Catat data minimum yang diperlukan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-TR-10",
+    "title": "BUKTI BAYAR DAN KEUANGAN",
+    "description": "Pencatatan tagihan, penerimaan resmi, dan rekonsiliasi.",
+    "groups": [
+      {
+        "title": "A. Identitas transaksi",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Nomor kuitansi resmi"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Nama pembayar / penanggung jawab"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Kelas / rute"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Versi tarif yang sah"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Kanal pembayaran / referensi transaksi"
+          }
+        ]
+      },
+      {
+        "title": "B. Rekonsiliasi",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "19",
+            "label": "Tagihan yang disetujui (Rp)"
+          },
+          {
+            "kind": "input",
+            "id": "20",
+            "label": "Subsidi yang disetujui (Rp)"
+          },
+          {
+            "kind": "input",
+            "id": "21",
+            "label": "Penerimaan terverifikasi (Rp)"
+          },
+          {
+            "kind": "total",
+            "id": "22",
+            "label": "KEWAJIBAN SETELAH SUBSIDI"
+          },
+          {
+            "kind": "total",
+            "id": "23",
+            "label": "SELISIH PENERIMAAN"
+          }
+        ]
+      },
+      {
+        "title": "C. Pengesahan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "26",
+            "label": "Status penerimaan"
+          },
+          {
+            "kind": "input",
+            "id": "27",
+            "label": "Sumber subsidi / persetujuan bila ada"
+          },
+          {
+            "kind": "input",
+            "id": "28",
+            "label": "Nama / paraf petugas keuangan"
+          },
+          {
+            "kind": "input",
+            "id": "29",
+            "label": "Nama / paraf pemeriksa"
+          },
+          {
+            "kind": "note",
+            "id": "30",
+            "label": "Nomor kuitansi resmi diterbitkan setelah penerimaan terverifikasi. Donasi sukarela dicatat terpisah; tidak memengaruhi pelayanan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-JNZ-01",
+    "title": "PERMOHONAN, SKRINING DAN REGISTRASI",
+    "description": "Penerimaan permohonan transportasi jenazah dan validasi jenis penugasan.",
+    "groups": [
+      {
+        "title": "A. Permohonan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nama / kontak pelapor dan hubungan"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Identitas jenazah / kode sementara"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Lokasi jemput dan akses"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Tujuan / penerima dan kontak"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Jadwal / rute"
+          },
+          {
+            "kind": "input",
+            "id": "17",
+            "label": "Kategori penugasan"
+          }
+        ]
+      },
+      {
+        "title": "B. Skrining",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "20",
+            "label": "Kematian dikonfirmasi pihak berwenang"
+          },
+          {
+            "kind": "input",
+            "id": "21",
+            "label": "Pihak yang mengonfirmasi / waktu"
+          },
+          {
+            "kind": "input",
+            "id": "22",
+            "label": "Dokumen kematian / izin / persetujuan"
+          },
+          {
+            "kind": "input",
+            "id": "23",
+            "label": "Penemuan baru / dugaan tidak wajar / tanpa identitas"
+          },
+          {
+            "kind": "input",
+            "id": "24",
+            "label": "Risiko infeksi / pembusukan / cairan tubuh"
+          },
+          {
+            "kind": "input",
+            "id": "25",
+            "label": "Medan / benda tajam / akses khusus"
+          },
+          {
+            "kind": "input",
+            "id": "26",
+            "label": "Peti / keranda / kantong jenazah"
+          },
+          {
+            "kind": "input",
+            "id": "27",
+            "label": "Rincian skrining dan instruksi"
+          }
+        ]
+      },
+      {
+        "title": "C. Keputusan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "30",
+            "label": "Status permohonan"
+          },
+          {
+            "kind": "input",
+            "id": "31",
+            "label": "Koordinasi pihak berwenang"
+          },
+          {
+            "kind": "input",
+            "id": "32",
+            "label": "Pihak yang dihubungi dan waktu"
+          },
+          {
+            "kind": "input",
+            "id": "33",
+            "label": "Status kematian / izin / arah penanganan"
+          },
+          {
+            "kind": "input",
+            "id": "34",
+            "label": "Nama / paraf petugas Posko"
+          },
+          {
+            "kind": "note",
+            "id": "35",
+            "label": "Jika kematian belum terkonfirmasi, anggap potensi pasien hidup; aktifkan prosedur kegawatdaruratan. Jangan menggunakan kantong jenazah."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-JNZ-02",
+    "title": "ASESMEN RISIKO DAN KOORDINASI",
+    "description": "Penilaian bahaya, APD, persetujuan pemindahan, dan eskalasi.",
+    "groups": [
+      {
+        "title": "A. Penugasan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Kategori"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Lokasi / waktu asesmen"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Safety Officer / petugas ditunjuk"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Kematian terkonfirmasi pihak berwenang"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Izin pemindahan / status barang bukti"
+          }
+        ]
+      },
+      {
+        "title": "B. Asesmen bahaya",
+        "fields": [
+          {
+            "kind": "fixed",
+            "id": "19",
+            "columns": [
+              "Bahaya",
+              "Ada / tidak",
+              "Mitigasi / arahan"
+            ],
+            "items": [
+              {
+                "id": "20",
+                "label": "Cairan tubuh / percikan"
+              },
+              {
+                "id": "21",
+                "label": "Luka / benda tajam"
+              },
+              {
+                "id": "22",
+                "label": "Pembusukan / kontaminasi berat"
+              },
+              {
+                "id": "23",
+                "label": "Dugaan infeksi / protokol khusus"
+              },
+              {
+                "id": "24",
+                "label": "Lalu lintas / medan / pengangkatan"
+              },
+              {
+                "id": "25",
+                "label": "Ruang terbatas / gas / kekurangan oksigen"
+              },
+              {
+                "id": "26",
+                "label": "Bahan kimia / listrik / api / reruntuhan"
+              }
+            ],
+            "rows": 0
+          },
+          {
+            "kind": "input",
+            "id": "27",
+            "label": "Tingkat risiko internal"
+          },
+          {
+            "kind": "input",
+            "id": "28",
+            "label": "APD ditetapkan menurut paparan / protokol"
+          },
+          {
+            "kind": "input",
+            "id": "29",
+            "label": "Kebutuhan kantong / label / segel"
+          },
+          {
+            "kind": "input",
+            "id": "30",
+            "label": "Jumlah kru / alat / tim khusus"
+          }
+        ]
+      },
+      {
+        "title": "C. Koordinasi",
+        "fields": [
+          {
+            "kind": "repeat",
+            "id": "33",
+            "columns": [
+              "Waktu",
+              "Instansi / nama / jabatan",
+              "Arahan / izin",
+              "Bukti / nomor"
+            ],
+            "items": [],
+            "rows": 4
+          },
+          {
+            "kind": "input",
+            "id": "38",
+            "label": "Keputusan"
+          },
+          {
+            "kind": "input",
+            "id": "39",
+            "label": "Alasan dan syarat sebelum pemindahan"
+          },
+          {
+            "kind": "input",
+            "id": "40",
+            "label": "Paraf Safety Officer"
+          },
+          {
+            "kind": "input",
+            "id": "41",
+            "label": "Paraf pengendali"
+          },
+          {
+            "kind": "note",
+            "id": "42",
+            "label": "Klasifikasi internal, bukan standar resmi. Jangan masuk lokasi berbahaya atau memindahkan jenazah tanpa konfirmasi/izin yang diperlukan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-JNZ-03",
+    "title": "ESTIMASI DAN PERSETUJUAN BIAYA",
+    "description": "Estimasi transportasi terencana atau bantuan sosial; penugasan kemanusiaan Rp0.",
+    "groups": [
+      {
+        "title": "A. Data layanan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Pemohon / penanggung jawab"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Kategori"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Rute"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Versi SK tarif / persetujuan"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Zona dan segmen tambahan estimasi"
+          }
+        ]
+      },
+      {
+        "title": "B. Estimasi biaya (Rp)",
+        "fields": [
+          {
+            "kind": "cost",
+            "id": "19",
+            "columns": [
+              "Komponen",
+              "Jumlah / unit",
+              "Tarif per unit (Rp)",
+              "Subtotal (Rp)"
+            ],
+            "items": [
+              {
+                "id": "20",
+                "label": "Tarif dasar"
+              },
+              {
+                "id": "21",
+                "label": "Jarak tambahan (km × tarif/km)"
+              },
+              {
+                "id": "22",
+                "label": "Tol / parkir / penyeberangan"
+              },
+              {
+                "id": "23",
+                "label": "Akomodasi / kebutuhan khusus disetujui"
+              },
+              {
+                "id": "24",
+                "label": "Biaya aktual lain disetujui"
+              }
+            ],
+            "rows": 0
+          },
+          {
+            "kind": "total",
+            "id": "25",
+            "label": "SUBTOTAL BIAYA"
+          },
+          {
+            "kind": "input",
+            "id": "26",
+            "label": "Subsidi disetujui (Rp)"
+          },
+          {
+            "kind": "input",
+            "id": "27",
+            "label": "Penugasan kemanusiaan Rp0?"
+          },
+          {
+            "kind": "total",
+            "id": "28",
+            "label": "JUMLAH KEWAJIBAN PENGGUNA"
+          },
+          {
+            "kind": "note",
+            "id": "29",
+            "label": "Isi jumlah dan tarif per unit untuk seluruh komponen; gunakan 0 pada yang tidak berlaku. Sel abu-abu/merah muda dihitung otomatis. Tarif dan subsidi harus diverifikasi."
+          }
+        ]
+      },
+      {
+        "title": "C. Persetujuan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "32",
+            "label": "Rincian, pemisahan biaya pihak ketiga, catatan untuk Rp0"
+          },
+          {
+            "kind": "input",
+            "id": "33",
+            "label": "Status estimasi"
+          },
+          {
+            "kind": "input",
+            "id": "34",
+            "label": "Nama / tanda tangan pemohon"
+          },
+          {
+            "kind": "input",
+            "id": "35",
+            "label": "Nama / paraf petugas"
+          },
+          {
+            "kind": "note",
+            "id": "36",
+            "label": "Tarif dalam SPO adalah usulan; Rp0 untuk evakuasi kemanusiaan. Biaya operasional internal dicatat di FR-JNZ-07, bukan dibebankan kepada masyarakat."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-JNZ-04",
+    "title": "ASESMEN DAN PERSETUJUAN BANTUAN SOSIAL",
+    "description": "Asesmen dan dokumentasi pemberian keringanan berdasarkan kebutuhan.",
+    "groups": [
+      {
+        "title": "A. Identitas minimum",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Pemohon / penanggung jawab"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Kontak pemohon"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Rute / kebutuhan"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Kategori kebutuhan"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Dokumen pendukung"
+          },
+          {
+            "kind": "input",
+            "id": "17",
+            "label": "Ringkasan kebutuhan / hasil verifikasi tanpa data berlebihan"
+          }
+        ]
+      },
+      {
+        "title": "B. Usulan dan persetujuan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "20",
+            "label": "Tarif yang disetujui (Rp)"
+          },
+          {
+            "kind": "input",
+            "id": "21",
+            "label": "Usulan subsidi (%)"
+          },
+          {
+            "kind": "input",
+            "id": "22",
+            "label": "Nilai subsidi disetujui (Rp)"
+          },
+          {
+            "kind": "input",
+            "id": "23",
+            "label": "Sisa kewajiban pengguna (Rp)"
+          },
+          {
+            "kind": "input",
+            "id": "24",
+            "label": "Sumber dana / pos anggaran"
+          },
+          {
+            "kind": "input",
+            "id": "25",
+            "label": "Status"
+          },
+          {
+            "kind": "input",
+            "id": "26",
+            "label": "Alasan keputusan / kewenangan / verifikasi lanjutan"
+          }
+        ]
+      },
+      {
+        "title": "C. Pengesahan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "29",
+            "label": "Nama / paraf pengusul"
+          },
+          {
+            "kind": "input",
+            "id": "30",
+            "label": "Nama / jabatan dan tanda tangan pemberi persetujuan"
+          },
+          {
+            "kind": "input",
+            "id": "31",
+            "label": "Nama / paraf Keuangan"
+          },
+          {
+            "kind": "input",
+            "id": "32",
+            "label": "Tanggal / jam"
+          },
+          {
+            "kind": "note",
+            "id": "33",
+            "label": "Formulir merupakan dokumentasi, bukan keputusan otomatis. Ketiadaan dokumen tidak otomatis menolak bantuan; ikuti kewenangan dan kebijakan yang disahkan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-JNZ-05",
+    "title": "DAFTAR TILIK ARMADA, PERSONEL DAN PERALATAN",
+    "description": "Verifikasi kendaraan jenazah, kru, APD dan kesiapan sebelum penugasan.",
+    "groups": [
+      {
+        "title": "A. Penugasan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nomor armada / nomor polisi"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Kategori"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Risiko"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Tujuan / penerima"
+          },
+          {
+            "kind": "repeat",
+            "id": "16",
+            "columns": [
+              "Nama personel",
+              "Peran",
+              "Kompetensi / pelatihan",
+              "Paraf"
+            ],
+            "items": [],
+            "rows": 5
+          }
+        ]
+      },
+      {
+        "title": "B. Daftar tilik",
+        "fields": [
+          {
+            "kind": "check",
+            "id": "23",
+            "columns": [
+              "No.",
+              "Pemeriksaan",
+              "Hasil",
+              "Catatan / tindakan"
+            ],
+            "items": [
+              {
+                "id": "24",
+                "label": "SIM / dokumen / kondisi armada"
+              },
+              {
+                "id": "25",
+                "label": "Ban, rem, penerangan, bahan bakar"
+              },
+              {
+                "id": "26",
+                "label": "Komunikasi, APAR, sabuk"
+              },
+              {
+                "id": "27",
+                "label": "Kebersihan ruang jenazah"
+              },
+              {
+                "id": "28",
+                "label": "Tandu, keranda / pengunci / alat bantu angkat"
+              },
+              {
+                "id": "29",
+                "label": "Kantong jenazah sesuai ukuran / kapasitas / utuh"
+              },
+              {
+                "id": "30",
+                "label": "Label identitas dan segel sesuai arahan"
+              },
+              {
+                "id": "31",
+                "label": "Sarung tangan sesuai risiko"
+              },
+              {
+                "id": "32",
+                "label": "Apron / gaun / coverall sesuai asesmen"
+              },
+              {
+                "id": "33",
+                "label": "Masker / respirator / pelindung mata sesuai asesmen"
+              },
+              {
+                "id": "34",
+                "label": "Boots / APD mekanis sesuai bahaya"
+              },
+              {
+                "id": "35",
+                "label": "Deterjen, disinfektan, spill kit, wadah limbah"
+              },
+              {
+                "id": "36",
+                "label": "Konfirmasi penerima / izin / status kematian"
+              },
+              {
+                "id": "37",
+                "label": "Briefing, jalur aman dan komunikasi Posko"
+              }
+            ],
+            "rows": 0
+          }
+        ]
+      },
+      {
+        "title": "C. Kesiapan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "40",
+            "label": "Status"
+          },
+          {
+            "kind": "input",
+            "id": "41",
+            "label": "Koreksi / arahan / kebutuhan tim khusus"
+          },
+          {
+            "kind": "input",
+            "id": "42",
+            "label": "Paraf pemeriksa / Safety Officer"
+          },
+          {
+            "kind": "input",
+            "id": "43",
+            "label": "Paraf koordinator"
+          },
+          {
+            "kind": "input",
+            "id": "44",
+            "label": "Jam berangkat"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-JNZ-06",
+    "title": "IDENTIFIKASI DAN SERAH TERIMA JENAZAH",
+    "description": "Menjaga kesinambungan identitas, kantong/segel, dan barang pribadi.",
+    "groups": [
+      {
+        "title": "A. Identifikasi administratif",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Identitas terverifikasi / kode sementara unik"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Instansi yang menetapkan identitas / kode"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Lokasi / waktu pemindahan"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Nomor kantong / label / segel"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Kondisi kantong / peti"
+          },
+          {
+            "kind": "input",
+            "id": "17",
+            "label": "Izin pemindahan / instruksi otoritas"
+          },
+          {
+            "kind": "input",
+            "id": "18",
+            "label": "Tujuan / instansi penerima"
+          }
+        ]
+      },
+      {
+        "title": "B. Barang dan dokumen",
+        "fields": [
+          {
+            "kind": "repeat",
+            "id": "21",
+            "columns": [
+              "No. / kode",
+              "Deskripsi barang / dokumen",
+              "Kondisi / segel",
+              "Penerima / paraf"
+            ],
+            "items": [],
+            "rows": 6
+          },
+          {
+            "kind": "input",
+            "id": "28",
+            "label": "Ketidaksesuaian / catatan arahan otoritas"
+          },
+          {
+            "kind": "input",
+            "id": "29",
+            "label": "Status segel"
+          }
+        ]
+      },
+      {
+        "title": "C. Serah terima",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "32",
+            "label": "Tanggal / jam penerimaan"
+          },
+          {
+            "kind": "input",
+            "id": "33",
+            "label": "Status"
+          },
+          {
+            "kind": "input",
+            "id": "34",
+            "label": "Nama / jabatan petugas penyerah"
+          },
+          {
+            "kind": "input",
+            "id": "35",
+            "label": "Nama / jabatan penerima sah"
+          },
+          {
+            "kind": "input",
+            "id": "36",
+            "label": "Tanda tangan penyerah"
+          },
+          {
+            "kind": "input",
+            "id": "37",
+            "label": "Tanda tangan penerima"
+          },
+          {
+            "kind": "note",
+            "id": "38",
+            "label": "Jangan membuka segel, memisahkan barang bukti, atau meninggalkan jenazah tanpa penerima sah. Jaga privasi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-JNZ-07",
+    "title": "LAPORAN PENUGASAN KEMANUSIAAN",
+    "description": "Registrasi evakuasi Rp0, biaya internal, dan dokumentasi koordinasi.",
+    "groups": [
+      {
+        "title": "A. Penugasan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nomor armada / nomor polisi"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Kasus"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Kode identitas / nomor kejadian"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Lokasi dan tujuan"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Instansi / arahan / izin"
+          },
+          {
+            "kind": "input",
+            "id": "17",
+            "label": "Tim dan durasi"
+          },
+          {
+            "kind": "input",
+            "id": "18",
+            "label": "Odometer / jarak aktual"
+          },
+          {
+            "kind": "input",
+            "id": "19",
+            "label": "Ringkasan dan status serah terima"
+          }
+        ]
+      },
+      {
+        "title": "B. Biaya operasional internal",
+        "fields": [
+          {
+            "kind": "cost",
+            "id": "22",
+            "columns": [
+              "Komponen",
+              "Jumlah / unit",
+              "Tarif per unit (Rp)",
+              "Subtotal (Rp)"
+            ],
+            "items": [
+              {
+                "id": "23",
+                "label": "Bahan bakar / operasional kendaraan"
+              },
+              {
+                "id": "24",
+                "label": "Kantong jenazah / APD / BHP"
+              },
+              {
+                "id": "25",
+                "label": "Disinfeksi dan limbah"
+              },
+              {
+                "id": "26",
+                "label": "Biaya personel internal"
+              },
+              {
+                "id": "27",
+                "label": "Tol / parkir / kebutuhan aktual lainnya"
+              }
+            ],
+            "rows": 0
+          },
+          {
+            "kind": "total",
+            "id": "28",
+            "label": "TOTAL BIAYA OPERASIONAL INTERNAL"
+          },
+          {
+            "kind": "note",
+            "id": "29",
+            "label": "Isi jumlah dan tarif per unit untuk seluruh komponen; gunakan 0 pada yang tidak berlaku. Sel abu-abu/merah muda dihitung otomatis. Tarif dan subsidi harus diverifikasi."
+          },
+          {
+            "kind": "total",
+            "id": "30",
+            "label": "TARIF KEPADA KELUARGA / MASYARAKAT"
+          },
+          {
+            "kind": "input",
+            "id": "31",
+            "label": "Sumber pembiayaan / pos anggaran"
+          },
+          {
+            "kind": "input",
+            "id": "32",
+            "label": "Bukti / catatan pertanggungjawaban"
+          }
+        ]
+      },
+      {
+        "title": "C. Pengesahan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "35",
+            "label": "Paraf kru / koordinator"
+          },
+          {
+            "kind": "input",
+            "id": "36",
+            "label": "Paraf Keuangan"
+          },
+          {
+            "kind": "input",
+            "id": "37",
+            "label": "Tanggal verifikasi"
+          },
+          {
+            "kind": "note",
+            "id": "38",
+            "label": "Tarif publik Rp0. Jangan membebankan biaya operasional internal kepada keluarga/masyarakat; perjalanan baru dinilai terpisah sesuai SPO."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-JNZ-08",
+    "title": "DISINFEKSI DAN PEMULIHAN KESIAPAN",
+    "description": "Checklist kendaraan, personel, peralatan, limbah dan status operasional.",
+    "groups": [
+      {
+        "title": "A. Identitas / asesmen",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nomor armada / nomor polisi"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Tingkat risiko"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Nama pelaksana / pemeriksa"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Area dekontaminasi / mulai / selesai"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "APD sesuai asesmen"
+          },
+          {
+            "kind": "input",
+            "id": "17",
+            "label": "Produk / konsentrasi / waktu kontak sesuai label"
+          }
+        ]
+      },
+      {
+        "title": "B. Kendaraan dan peralatan",
+        "fields": [
+          {
+            "kind": "check",
+            "id": "20",
+            "columns": [
+              "No.",
+              "Pemeriksaan",
+              "Hasil",
+              "Catatan / tindakan"
+            ],
+            "items": [
+              {
+                "id": "21",
+                "label": "Zona bersih / kotor terpisah, akses dibatasi"
+              },
+              {
+                "id": "22",
+                "label": "Tumpahan dikendalikan, benda tajam aman"
+              },
+              {
+                "id": "23",
+                "label": "Ruang jenazah dibersihkan sebelum disinfeksi"
+              },
+              {
+                "id": "24",
+                "label": "Tandu, pengunci, lantai, pegangan diproses"
+              },
+              {
+                "id": "25",
+                "label": "Kabin pengemudi dan kain terpisah diperiksa"
+              },
+              {
+                "id": "26",
+                "label": "Waktu kontak dan kompatibilitas material dipenuhi"
+              },
+              {
+                "id": "27",
+                "label": "Alat pakai ulang disinfeksi, dikeringkan dan diuji"
+              },
+              {
+                "id": "28",
+                "label": "Alat elektronik mengikuti petunjuk pabrikan"
+              }
+            ],
+            "rows": 0
+          }
+        ]
+      },
+      {
+        "title": "C. Personel dan limbah",
+        "fields": [
+          {
+            "kind": "check",
+            "id": "31",
+            "columns": [
+              "No.",
+              "Pemeriksaan",
+              "Hasil",
+              "Catatan / tindakan"
+            ],
+            "items": [
+              {
+                "id": "32",
+                "label": "Pelepasan APD terlatih, kebersihan tangan"
+              },
+              {
+                "id": "33",
+                "label": "APD sekali pakai dipisahkan ke wadah sesuai"
+              },
+              {
+                "id": "34",
+                "label": "APD pakai ulang diproses / disimpan bersih"
+              },
+              {
+                "id": "35",
+                "label": "Linen dikemas tanpa dikibas"
+              },
+              {
+                "id": "36",
+                "label": "Limbah tertutup / jalur resmi tercatat"
+              },
+              {
+                "id": "37",
+                "label": "Pajanan / cedera dilaporkan jika terjadi"
+              },
+              {
+                "id": "38",
+                "label": "Persediaan APD, kantong, BHP diisi ulang"
+              }
+            ],
+            "rows": 0
+          }
+        ]
+      },
+      {
+        "title": "D. Verifikasi",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "41",
+            "label": "Rincian produk, area, limbah dan penyimpangan"
+          },
+          {
+            "kind": "input",
+            "id": "42",
+            "label": "Status armada"
+          },
+          {
+            "kind": "input",
+            "id": "43",
+            "label": "Paraf pelaksana"
+          },
+          {
+            "kind": "input",
+            "id": "44",
+            "label": "Paraf pemeriksa / koordinator"
+          },
+          {
+            "kind": "note",
+            "id": "45",
+            "label": "Jangan menyemprot disinfektan permukaan ke kulit/personel. Risiko khusus mengikuti instruksi PPI dan otoritas kesehatan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-JNZ-09",
+    "title": "LAPORAN INSIDEN, CEDERA DAN PAJANAN",
+    "description": "Dokumentasi kejadian, respons medis, laporan, dan tindak lanjut.",
+    "groups": [
+      {
+        "title": "A. Identitas kejadian",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nomor armada / nomor polisi"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Nama / ID petugas pelapor"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Lokasi / waktu kejadian"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Kategori"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "APD yang digunakan"
+          },
+          {
+            "kind": "input",
+            "id": "17",
+            "label": "Kronologi faktual / jenis pajanan"
+          }
+        ]
+      },
+      {
+        "title": "B. Respons",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "20",
+            "label": "Pertolongan awal / pengamanan lokasi"
+          },
+          {
+            "kind": "input",
+            "id": "21",
+            "label": "Pihak yang diberitahukan dan waktu"
+          },
+          {
+            "kind": "input",
+            "id": "22",
+            "label": "Rujukan penilaian medis / fasilitas"
+          },
+          {
+            "kind": "input",
+            "id": "23",
+            "label": "Tindak lanjut medis sesuai arahan tenaga kesehatan"
+          },
+          {
+            "kind": "input",
+            "id": "24",
+            "label": "Status personel / armada"
+          },
+          {
+            "kind": "input",
+            "id": "25",
+            "label": "Dokumen atau bukti pendukung (akses terbatas)"
+          }
+        ]
+      },
+      {
+        "title": "C. Tindak lanjut",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "28",
+            "label": "Hasil kaji ulang / tindakan korektif"
+          },
+          {
+            "kind": "input",
+            "id": "29",
+            "label": "PIC / target waktu"
+          },
+          {
+            "kind": "input",
+            "id": "30",
+            "label": "Status"
+          },
+          {
+            "kind": "input",
+            "id": "31",
+            "label": "Paraf pelapor"
+          },
+          {
+            "kind": "input",
+            "id": "32",
+            "label": "Paraf Safety Officer / koordinator"
+          },
+          {
+            "kind": "note",
+            "id": "33",
+            "label": "Segera cari penilaian medis untuk pajanan/cedera; data rahasia dan akses dibatasi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FR-JNZ-10",
+    "title": "REALISASI PERJALANAN, BIAYA DAN KUITANSI",
+    "description": "Rekonsiliasi pelayanan terencana, bantuan sosial, dan pencatatan Rp0.",
+    "groups": [
+      {
+        "title": "A. Identitas transaksi",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "10",
+            "label": "Nomor registrasi penugasan"
+          },
+          {
+            "kind": "input",
+            "id": "11",
+            "label": "Tanggal / jam pencatatan"
+          },
+          {
+            "kind": "input",
+            "id": "12",
+            "label": "Nomor armada / nomor polisi"
+          },
+          {
+            "kind": "input",
+            "id": "13",
+            "label": "Kategori"
+          },
+          {
+            "kind": "input",
+            "id": "14",
+            "label": "Nama pembayar / penanggung jawab"
+          },
+          {
+            "kind": "input",
+            "id": "15",
+            "label": "Rute / zona / versi SK tarif"
+          },
+          {
+            "kind": "input",
+            "id": "16",
+            "label": "Odometer awal / akhir (km)"
+          },
+          {
+            "kind": "input",
+            "id": "17",
+            "label": "Jarak tambahan terverifikasi (km)"
+          },
+          {
+            "kind": "input",
+            "id": "18",
+            "label": "Durasi / waktu selesai"
+          },
+          {
+            "kind": "input",
+            "id": "19",
+            "label": "Nomor kuitansi / referensi transaksi"
+          }
+        ]
+      },
+      {
+        "title": "B. Biaya layanan",
+        "fields": [
+          {
+            "kind": "cost",
+            "id": "22",
+            "columns": [
+              "Komponen",
+              "Jumlah / unit",
+              "Tarif per unit (Rp)",
+              "Subtotal (Rp)"
+            ],
+            "items": [
+              {
+                "id": "23",
+                "label": "Tarif dasar"
+              },
+              {
+                "id": "24",
+                "label": "Jarak tambahan (km × tarif/km)"
+              },
+              {
+                "id": "25",
+                "label": "Tol / parkir / penyeberangan"
+              },
+              {
+                "id": "26",
+                "label": "Kebutuhan khusus disetujui"
+              },
+              {
+                "id": "27",
+                "label": "Biaya aktual lain disetujui"
+              }
+            ],
+            "rows": 0
+          },
+          {
+            "kind": "total",
+            "id": "28",
+            "label": "SUBTOTAL BIAYA"
+          },
+          {
+            "kind": "input",
+            "id": "29",
+            "label": "Subsidi disetujui (Rp)"
+          },
+          {
+            "kind": "input",
+            "id": "30",
+            "label": "Penugasan kemanusiaan Rp0?"
+          },
+          {
+            "kind": "total",
+            "id": "31",
+            "label": "JUMLAH KEWAJIBAN PENGGUNA"
+          },
+          {
+            "kind": "input",
+            "id": "32",
+            "label": "Estimasi sebelumnya (Rp)"
+          },
+          {
+            "kind": "total",
+            "id": "33",
+            "label": "SELISIH TERHADAP ESTIMASI"
+          },
+          {
+            "kind": "note",
+            "id": "34",
+            "label": "Isi jumlah dan tarif per unit untuk seluruh komponen; gunakan 0 pada yang tidak berlaku. Sel abu-abu/merah muda dihitung otomatis. Tarif dan subsidi harus diverifikasi."
+          },
+          {
+            "kind": "input",
+            "id": "35",
+            "label": "Jumlah diterima (Rp)"
+          },
+          {
+            "kind": "input",
+            "id": "36",
+            "label": "Kanal pembayaran / bukti"
+          },
+          {
+            "kind": "input",
+            "id": "37",
+            "label": "Sumber subsidi / persetujuan"
+          }
+        ]
+      },
+      {
+        "title": "C. Pengesahan",
+        "fields": [
+          {
+            "kind": "input",
+            "id": "40",
+            "label": "Status"
+          },
+          {
+            "kind": "input",
+            "id": "41",
+            "label": "Catatan selisih, bukti, pembebasan dan tindak lanjut"
+          },
+          {
+            "kind": "input",
+            "id": "42",
+            "label": "Paraf kru"
+          },
+          {
+            "kind": "input",
+            "id": "43",
+            "label": "Paraf Keuangan / pemeriksa"
+          },
+          {
+            "kind": "note",
+            "id": "44",
+            "label": "Penugasan Rp0 tetap dicatat; biaya aktual internal pada FR-JNZ-07. Donasi sukarela tidak menjadi kewajiban pengguna."
+          }
+        ]
+      }
+    ]
+  }
+]

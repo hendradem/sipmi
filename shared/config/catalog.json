@@ -1,0 +1,340 @@
+{
+  "moduleRegistry": [
+    {
+      "id": "non_emergency",
+      "label": "Pelayanan Non-Emergency",
+      "route": "/services/non-emergency",
+      "status": "enabled"
+    },
+    {
+      "id": "emergency",
+      "label": "Pelayanan Emergency",
+      "route": null,
+      "status": "planned",
+      "integration": "Existing emergency dispatcher"
+    },
+    {
+      "id": "event_standby",
+      "label": "Penjagaan Event",
+      "route": null,
+      "status": "planned"
+    },
+    {
+      "id": "water_supply",
+      "label": "Distribusi Air Bersih",
+      "route": null,
+      "status": "planned"
+    },
+    {
+      "id": "disaster_response",
+      "label": "Penanggulangan Bencana",
+      "route": null,
+      "status": "planned"
+    },
+    {
+      "id": "other_services",
+      "label": "Pelayanan Lainnya",
+      "route": null,
+      "status": "planned"
+    }
+  ],
+  "serviceCatalog": {
+    "groups": [
+      {
+        "id": "patient_transport",
+        "label": "Transportasi Pasien Non-Emergency",
+        "sopId": "SOP-AGD-NE-01"
+      },
+      {
+        "id": "funeral_transport",
+        "label": "Pelayanan Ambulans Jenazah",
+        "sopId": "SOP-AGD-NE-02"
+      }
+    ],
+    "types": [
+      {
+        "id": "NE-P01",
+        "group": "patient_transport",
+        "origin": "home",
+        "destination": "hospital",
+        "tariffPlanId": "patient_standard",
+        "extraRequirements": [
+          "purpose_of_visit",
+          "receiving_party_confirmation"
+        ]
+      },
+      {
+        "id": "NE-P02",
+        "group": "patient_transport",
+        "origin": "hospital",
+        "destination": "home",
+        "tariffPlanId": "patient_standard",
+        "extraRequirements": [
+          "discharge_confirmation",
+          "home_receiver_confirmation"
+        ]
+      },
+      {
+        "id": "NE-P03",
+        "group": "patient_transport",
+        "origin": "hospital",
+        "destination": "hospital",
+        "tariffPlanId": "patient_standard",
+        "extraRequirements": [
+          "transfer_document",
+          "receiving_hospital_confirmation",
+          "clinical_transport_plan"
+        ]
+      },
+      {
+        "id": "NE-J01",
+        "group": "funeral_transport",
+        "origin": "hospital",
+        "destination": "home",
+        "tariffPlanId": "funeral_standard",
+        "extraRequirements": [
+          "hospital_release",
+          "receiving_party_confirmation"
+        ]
+      },
+      {
+        "id": "NE-J02",
+        "group": "funeral_transport",
+        "origin": "hospital",
+        "destination": "hospital",
+        "tariffPlanId": "funeral_standard",
+        "extraRequirements": [
+          "hospital_release",
+          "receiving_hospital_confirmation",
+          "transfer_purpose"
+        ]
+      },
+      {
+        "id": "NE-J03",
+        "group": "funeral_transport",
+        "origin": "home",
+        "destination": "hospital",
+        "tariffPlanId": "funeral_standard",
+        "extraRequirements": [
+          "receiving_hospital_confirmation",
+          "transfer_purpose"
+        ]
+      },
+      {
+        "id": "NE-J04",
+        "group": "funeral_transport",
+        "origin": "home",
+        "destination": "cemetery",
+        "tariffPlanId": "funeral_standard",
+        "extraRequirements": [
+          "cemetery_confirmation"
+        ]
+      },
+      {
+        "id": "NE-J05",
+        "group": "funeral_transport",
+        "origin": "cemetery",
+        "destination": "hospital",
+        "tariffPlanId": "funeral_special",
+        "extraRequirements": [
+          "exhumation_authorization",
+          "receiving_hospital_confirmation",
+          "authorized_preparation",
+          "handover_document"
+        ]
+      },
+      {
+        "id": "NE-J06",
+        "group": "funeral_transport",
+        "origin": "cemetery",
+        "destination": "cemetery",
+        "tariffPlanId": "funeral_special",
+        "extraRequirements": [
+          "exhumation_authorization",
+          "destination_cemetery_confirmation",
+          "authorized_preparation",
+          "handover_document"
+        ]
+      }
+    ],
+    "requirementPolicy": {
+      "status": "draft_requires_review",
+      "patientCommon": [
+        "requester_identity",
+        "patient_identity",
+        "clinical_assessment_by_authorized_person",
+        "non_emergency_eligibility_confirmed",
+        "transport_consent"
+      ],
+      "funeralCommon": [
+        "requester_identity",
+        "deceased_identity",
+        "lawful_death_documentation",
+        "transport_risk_assessment",
+        "receiving_party_confirmation"
+      ],
+      "conditional": [
+        {
+          "when": "legal_or_forensic_case",
+          "require": "competent_authority_instruction"
+        }
+      ],
+      "unknownConditionalAnswer": "needs_review",
+      "notApplicableRequiresReason": true,
+      "checklistCompletionIsNotAuthorization": true
+    }
+  },
+  "pricing": {
+    "status": "simulation_only_not_approved",
+    "plans": [
+      {
+        "id": "patient_standard",
+        "basePrice": 200000,
+        "includedKm": 20,
+        "distanceRate": 4500,
+        "freeWaitingMinutes": 30,
+        "waitingRateHourly": 25000
+      },
+      {
+        "id": "funeral_standard",
+        "basePrice": 150000,
+        "includedKm": 20,
+        "distanceRate": 4500,
+        "freeWaitingMinutes": 30,
+        "waitingRateHourly": 25000
+      },
+      {
+        "id": "funeral_special",
+        "basePrice": 300000,
+        "includedKm": 20,
+        "distanceRate": 4500,
+        "freeWaitingMinutes": 30,
+        "waitingRateHourly": 25000
+      }
+    ],
+    "version": "simulation-v1",
+    "addons": [
+      {
+        "id": "nurse",
+        "unitPrice": 75000,
+        "unit": "initial_assignment",
+        "groups": [
+          "patient_transport"
+        ]
+      },
+      {
+        "id": "extra_handler",
+        "unitPrice": 50000,
+        "unit": "initial_assignment",
+        "groups": [
+          "funeral_transport"
+        ]
+      },
+      {
+        "id": "oxygen",
+        "unitPrice": null,
+        "unit": "manual_cost",
+        "groups": [
+          "patient_transport"
+        ]
+      },
+      {
+        "id": "consumables",
+        "unitPrice": null,
+        "unit": "manual_cost"
+      },
+      {
+        "id": "toll_parking_ferry",
+        "unitPrice": null,
+        "unit": "actual_cost"
+      },
+      {
+        "id": "extended_personnel",
+        "unitPrice": null,
+        "unit": "manual_cost"
+      }
+    ],
+    "rules": {
+      "billableDistance": "sum eligible journey legs; exclude detours or internal trips not attributable to service",
+      "distanceCost": "round(max(0, billableDistanceKm - includedKm) * distanceRate)",
+      "waitingCost": "round(max(0, waitingMinutes - freeWaitingMinutes) * waitingRateHourly / 60)",
+      "subtotal": "basePrice + distanceCost + waitingCost + sum(addonAmounts)",
+      "subsidy": "round(eligibleSubtotal * subsidyPercent / 100) or fixed amount capped at eligibleSubtotal",
+      "total": "subtotal - subsidyAmount",
+      "rounding": "Round each calculated monetary line to nearest integer IDR then sum; deterministic decimal arithmetic",
+      "subsidyOptions": [
+        0,
+        25,
+        50,
+        75,
+        100
+      ],
+      "subsidyEligibleLines": "All lines for simulation only; production policy requires explicit eligibility by line",
+      "preventDoubleCharging": true,
+      "manualCostsRequireReason": true,
+      "unpricedRequiredAddon": "block final estimate until explicitly entered or resolved",
+      "estimateAndActualSeparate": true,
+      "snapshotTariffVersion": true,
+      "includedPersonnelAndDuration": "Unconfirmed policy; simulation must display this limitation and allow separately entered extended duty cost",
+      "specialFuneralExclusions": [
+        "Exhumation",
+        "Burial",
+        "Forensic examination",
+        "Embalming",
+        "Coffin",
+        "Third-party permit fees"
+      ]
+    }
+  },
+  "checklistTemplates": {
+    "status": "draft_not_clinically_validated",
+    "predepartureShared": [
+      "vehicle_roadworthiness",
+      "fuel",
+      "communication",
+      "assignment_document",
+      "vehicle_restraints",
+      "required_personnel"
+    ],
+    "patientExtra": [
+      "stretcher_lock",
+      "patient_restraint",
+      "required_basic_life_support_equipment",
+      "oxygen_if_required",
+      "clinical_transport_plan"
+    ],
+    "funeralExtra": [
+      "body_transport_restraint",
+      "risk_based_ppe",
+      "identity_and_release_documents",
+      "required_containment"
+    ],
+    "handover": [
+      "receiver_identity",
+      "subject_identity",
+      "handover_document",
+      "handover_time"
+    ],
+    "decontamination": [
+      "cleaning_completed",
+      "risk_based_disinfection",
+      "waste_handling",
+      "equipment_restocked",
+      "readiness_confirmed"
+    ],
+    "criticalityPolicy": "Safety-critical items defined by approved template; prototype example critical flags for roadworthiness, restraints, required personnel and required clinical equipment. Unknown or failed critical items block readiness."
+  },
+  "routes": [
+    "/",
+    "/services/non-emergency",
+    "/services/non-emergency/new",
+    "/services/non-emergency/calculator",
+    "/services/non-emergency/requirements",
+    "/services/non-emergency/checklists",
+    "/services/non-emergency/documents",
+    "/services/non-emergency/sop",
+    "/tools/unit-cost",
+    "/tools/fuel",
+    "/settings/configuration"
+  ]
+}
