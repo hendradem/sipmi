@@ -20,10 +20,10 @@ npm run generate
 npm run test:e2e
 ```
 For browser tests first install Chromium with `npx playwright install chromium`.
-Static output: `.output/public`. Serve using HTTP localhost or HTTPS, not file://.
+Static output: `dist`. Serve using HTTP localhost or HTTPS, not file://.
 
 ## Netlify
-Import existing GitHub project hendradem/sipmi, select main, use `netlify.toml`: command `npm run generate`, publish `.output/public`, Node 22. Netlify automatically deploys later pushes when continuous deployment is enabled.
+Import existing GitHub project hendradem/sipmi, select main, use `netlify.toml`: command `npm run generate`, publish `dist`, Node 22. Netlify automatically deploys later pushes when continuous deployment is enabled.
 
 ## Privacy, safety and limitations
 No backend, authentication, database, analytics, actual payment validation, medical decision support, official receipt, signature or actual dispatch. Reload/tab close clears memory; no personal data in localStorage, sessionStorage, cache or URL. Printed/copied material leaves application memory; default calculator copy excludes identities. Use fictitious input only. Repository is public: no original internal files, credentials or personal data committed.
