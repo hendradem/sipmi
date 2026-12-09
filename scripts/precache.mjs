@@ -1,7 +1,7 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
 import { join } from 'node:path'
-const dist='.output/public'
+const dist='dist'
 async function walk(dir){return (await Promise.all((await readdir(dir,{withFileTypes:true})).map(async e=>e.isDirectory()?walk(join(dir,e.name)):[join(dir,e.name)]))).flat()}
 const files=(await walk(dist)).filter(f=>!f.endsWith('/sw.js')&&!f.endsWith('.map')&&!f.endsWith('.br')&&!f.endsWith('.gz')).sort()
 const hash=createHash('sha256');for(const f of files)hash.update(await readFile(f))
