@@ -21,6 +21,9 @@ export default defineNuxtConfig({
     },
   },
   nitro: {
+    // Netlify auto-selects the `netlify-static` preset, which writes to `dist/`.
+    // Pin the output so precache, preview and netlify.toml all use the same folder.
+    output: { publicDir: '.output/public' },
     prerender: {
       routes: [
         ...catalog.routes,
